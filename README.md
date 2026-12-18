@@ -1,21 +1,21 @@
-# yt-dlp-douyin
+#yt-dlp-douyin
 
 > 为 YTDLnis 准备的 yt-dlp 抖音修复版  
 > 基于 yt-dlp 2026.12.12，合入上游补丁 [PR #17826](https://github.com/yt-dlp/yt-dlp/pull/17826)
 
 在 YTDLnis 里下载抖音视频时，可能会遇到：
 
-```text
-ERROR: [Douyin] ... Fresh cookies (not necessarily logged in) are needed
+```文本
+错误：[抖音]...需要新鲜的cookie(不一定登录)
 ```
 
-即使添加了抖音 cookies 也不行。原因是 yt-dlp 的抖音提取器缺少抖音现在要求的 `x-secsdk-web-signature` 签名，详情请求会被拒绝（`403 Blocked by ArgusSecurityPlugin Uifid Not Found`）。这个构建合入了上游修复 PR，补上了签名，**不需要 cookies** 就能下载抖音视频。
+即使添加了抖音 cookies 也不行。原因是 yt-dlp 的抖音提取器缺少抖音现在要求的 `x-secsdk-web-signature` 签名，详情请求会被拒绝（`未找到由ArgusSecurityPlugin Uifid阻止的403`）。这个构建合入了上游修复 PR，补上了签名，**不需要 cookies** 就能下载抖音视频。
 
 ## 版本信息
 
 | 项目 | 内容 |
 | --- | --- |
-| 基础版本 | yt-dlp 2026.12.12 |
+| 基础版本 |yt-dlp2026.12.12|
 | 补丁 | [PR #17826](https://github.com/yt-dlp/yt-dlp/pull/17826) |
 | 本构建版本 | 2026.12.12.1 |
 | 适用 | YTDLnis 自定义 fork |
@@ -26,14 +26,14 @@ ERROR: [Douyin] ... Fresh cookies (not necessarily logged in) are needed
 
 1. 打开 YTDLnis，进入 **更多 → 设置 → Updating → yt-dlp**。
 2. 点击 **自定义 fork**，新建一个源：
-   - 标题：`Douyin Fix`
-   - 仓库：`你的用户名/yt-dlp-douyin`
+   - 标题：`自定义`
+   - 仓库：`git-peng05/yt-dlp-douyin`
 3. 选中刚建的源，点 **立即检查**。
 4. 版本显示 `2026.12.12.1` 后，粘贴抖音分享链接即可下载。
 
 更新时会提示从非官方仓库更新 / unofficial build，这是正常的。
 
-## Release 附件
+##释放附件
 
 | 文件名 | 作用 |
 | --- | --- |
@@ -43,8 +43,8 @@ ERROR: [Douyin] ... Fresh cookies (not necessarily logged in) are needed
 
 这三个附件需要保持原名。校验：
 
-```bash
-sha256sum -c SHA2-256SUMS
+```猛击
+sha256sum-c SHA2-256SUMS
 ```
 
 ## 常见问题
